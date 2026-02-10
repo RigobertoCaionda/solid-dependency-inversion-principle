@@ -4,7 +4,7 @@ import { ICustomerService } from "App/interfaces/ICustomerService";
 export class CustomerService implements ICustomerService {
     constructor(private customerRepository: ICustomerRepository) {}
 
-    public getAllCustomers() {
-        return this.customerRepository.findAllWithAssociation();
+    public async getAllCustomers() {
+        return await this.customerRepository.findAllWithAssociation();
     }
 }

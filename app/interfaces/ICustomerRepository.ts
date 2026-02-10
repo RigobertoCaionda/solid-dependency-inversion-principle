@@ -1,3 +1,3 @@
 export interface ICustomerRepository {
-  findAllWithAssociation(): any
+  findAllWithAssociation(): Promise<any>;
 }
